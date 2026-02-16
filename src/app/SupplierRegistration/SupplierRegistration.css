@@ -1,0 +1,57 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(252, 249, 249)
+}
+
+h2 {
+    color: brown;
+    text-align: center;
+}
+
+.card {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#GeneralSupplierCheck,
+#ProductionSupplierCheck {
+    color: brown;
+}
+
+.col-4,.col-6{
+    background-color: white;
+}
+
+.tab-pane {
+    background-color: white
+}
+
+.card-body {
+    background-color: white;
+}
+
+label {
+    background-color: white;
+}
+
+#tab {
+    background-color: white;
+
+}
+
+.nav-item {
+    background-color: white;
+}
+
+.nav {
+    background-color: white;
+}
+
+.nav-link {
+    background-color: white;
+}
+
+.text-center {
+    background-color: white;
+
+}
